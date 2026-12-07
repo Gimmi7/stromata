@@ -2,7 +2,7 @@ tree_branch="stromate-book"
 work_path="/tmp/$tree_branch"
 
 # build the book
-mdbook build
+mdbook clean && mdbook build
 
 # create or clear the worktree
 if [ ! -d "$work_path" ];then

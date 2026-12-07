@@ -49,6 +49,4 @@
   - [ZooKeeper](./java/zookeeper.md)
   - [QA](./java/qa.md)
   - [Distributed Store](./java/distributed_store.md)
-- [Travelling Guideline](./travel/travelling_guideline.md)
 - [Raft](./raft/raft.md)
-  - [武汉](./travel/wuhan.md)

@@ -1,13 +1,12 @@
 [book]
 authors = ["wangcy"]
 language = "en"
-multilingual = false
 src = "src"
 title = "Stromata Of Gimmi7"
 
 [output.html]
 mathjax-support = true
-mathjax = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS-MML_HTMLorMML"
+additional-js = ["theme/mathjax-config.js"]
 
 [preprocessor.katex]
 after = ["links"]
