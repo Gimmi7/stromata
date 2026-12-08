@@ -12,6 +12,7 @@
   - [Range Proof](./cryptography/range_proof.md)
   - [PDL](./cryptography/pdl.md)
 - [Mathmatics](./mathmatics/index.md)
+  - [费马小定理](./mathmatics/fermats_little_theorem.md)
   - [欧几里德算法](./mathmatics/euclidean_algorithm.md)
   - [贝祖定理](./mathmatics/bezout_identity.md)
   - [拓展欧几里德算法](./mathmatics/extended_euclidean_algorithm.md)

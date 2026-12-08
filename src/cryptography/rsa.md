@@ -19,19 +19,24 @@ To encrypt a number you multiply it by itself pub times, making sure to wrap aro
 To decrypt a message, you multiply it by itself priv times and you get back to the original number.
 
 ## Derivation process
+> Terminology:\
+> gcd: 最大公约数 greatest common divisor \
+> lcm: 最小公倍数 least common multiple \
+> 欧拉函数$\varphi(n)$：表示小于等于n且与n互质的正整数数量, $m^{\varphi(n)}\equiv1\pmod n$
 
-* $ p,q $ : distinct equal-length primes. Thus p will not divide q-1 and q will not divide p-1, which ensures that $gcd(N, \phi(N))=1 $
+
 * $ n=p\times q $ : n is RSA max.
-* $\lambda(n)=lcm(p-1,q-1) $  
-* choose e: $ 2< e < \lambda(n), gcd(e,\lambda(n))=1 $  
-* determine d: $d \equiv e^{-1} \pmod{\lambda(n)} $
+* $ p,q $ : distinct equal-length primes. Thus p will not divide q-1 and q will not divide p-1, which ensures that $gcd(n, \varphi(n))=1$
+* $\varphi(n)=(p-1)(q-1)$  
+* choose e: $1< e < \varphi(n), gcd(e,\varphi(n))=1$  
+* determine d: $d \equiv e^{-1} \pmod{\varphi(n)}$
 
-encrypt: $ E_m= m^{e} \pmod{n} $    \
+encrypt: $E_m= m^{e} \pmod{n}$
 
-and encryptedMsg $ E(m) $ is decrypted via    \
-$ D_m= (E_m)^{d} \pmod{n} $   \
+and encryptedMsg $ E(m) $ is decrypted via\
+$D_m= (E_m)^{d} \pmod{n}$
 
-$ D_m=(m^{e})^{d} \equiv m^{ed} \equiv m^{ed \bmod ord_n(m)} \equiv m^{ed \bmod \lambda(n)} \equiv m^1 \equiv  m \pmod{n} $   \
+$D_m=(m^{e})^{d} \pmod n \equiv m^{ed} \pmod n \equiv m^{1+k\varphi(n)} \pmod n \equiv m^1 \pmod n \equiv  m \pmod{n}$
 
 ## RSA is not an ideal system for the future of cryptography
 
